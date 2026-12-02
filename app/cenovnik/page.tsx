@@ -91,7 +91,7 @@ export default function Cenovnik() {
             <div className="bg-white rounded-lg shadow-lg border-t-4 border-accent p-8 hover:shadow-xl transition-shadow">
               <div className="text-center">
                 <h3 className="text-2xl font-bold text-primary mb-4">Prvi pregled</h3>
-                <div className="text-4xl font-bold text-accent mb-4">3.500</div>
+                <div className="text-4xl font-bold text-accent mb-4">4.000</div>
                 <div className="text-gray-600 mb-6">dinara</div>
                 <ul className="text-left space-y-3 mb-8">
                   <li className="flex items-start">
@@ -209,14 +209,14 @@ export default function Cenovnik() {
               {/* Defektološko-logopedski tretman 30min */}
               <div className="bg-white rounded-lg p-8 text-center border hover:shadow-lg transition-shadow">
                 <h3 className="text-xl font-bold text-primary mb-4">Defektološko-logopedski tretman 30 minuta</h3>
-                <div className="text-3xl font-bold text-accent mb-2">1.700</div>
+                <div className="text-3xl font-bold text-accent mb-2">1.800</div>
                 <div className="text-gray-600">dinara</div>
               </div>
 
               {/* Defektološko-logopedski tretman 45min */}
               <div className="bg-white rounded-lg p-8 text-center border hover:shadow-lg transition-shadow">
                 <h3 className="text-xl font-bold text-primary mb-4">Defektološko-logopedski tretman 45 minuta</h3>
-                <div className="text-3xl font-bold text-accent mb-2">1.900</div>
+                <div className="text-3xl font-bold text-accent mb-2">2.000</div>
                 <div className="text-gray-600">dinara</div>
               </div>
 
